@@ -33,7 +33,7 @@ The authors' source is included unchanged as the `vendor/alp` Git submodule, pin
 
 ### Build, test, and run
 
-Prerequisites are Git, Python 3.9 or newer, and Clang with a working C++17 toolchain. On macOS, this requires the Xcode Command Line Tools. Run these commands from a terminal:
+Prerequisites are Git, Python 3.9–3.12, and Clang with a working C++17 toolchain. The saved M5 run used Python 3.9.6, and CI uses Python 3.11. These versions support the dependencies in `requirements.lock`. On macOS, this requires the Xcode Command Line Tools. Run these commands from a terminal:
 
 ```sh
 git clone --recurse-submodules https://github.com/Ovais09/csi5137-alp-reproduction.git
