@@ -1,0 +1,3 @@
+Validated 3 run(s), 1113 pairs, and 53 bit widths.
+Median of per-width paired speedups: 1.1054x
+Wrote summaries and figures to results/apple-m5

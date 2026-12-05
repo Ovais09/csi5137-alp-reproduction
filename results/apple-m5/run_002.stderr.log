@@ -1,0 +1,2 @@
+PASS all 53 original inputs, 1024 values each, measured widths 0..52, exact reconstruction
+PASS timed outputs checked bitwise after every batch

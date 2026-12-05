@@ -1,0 +1,44 @@
+[
+  {
+    "command": "/usr/bin/clang++  -I<repo>/vendor/alp/include -O3 -DNDEBUG -std=c++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.4.sdk -fno-fast-math -ffp-contract=off -mcpu=native -o CMakeFiles/alp_kernels.dir/vendor/alp/src/falp.cpp.o -c <repo>/vendor/alp/src/falp.cpp",
+    "directory": "<repo>/build",
+    "file": "<repo>/vendor/alp/src/falp.cpp",
+    "output": "CMakeFiles/alp_kernels.dir/vendor/alp/src/falp.cpp.o"
+  },
+  {
+    "command": "/usr/bin/clang++  -I<repo>/vendor/alp/include -O3 -DNDEBUG -std=c++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.4.sdk -fno-fast-math -ffp-contract=off -mcpu=native -o CMakeFiles/alp_kernels.dir/vendor/alp/src/fastlanes_generated_ffor.cpp.o -c <repo>/vendor/alp/src/fastlanes_generated_ffor.cpp",
+    "directory": "<repo>/build",
+    "file": "<repo>/vendor/alp/src/fastlanes_generated_ffor.cpp",
+    "output": "CMakeFiles/alp_kernels.dir/vendor/alp/src/fastlanes_generated_ffor.cpp.o"
+  },
+  {
+    "command": "/usr/bin/clang++  -I<repo>/vendor/alp/include -O3 -DNDEBUG -std=c++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.4.sdk -fno-fast-math -ffp-contract=off -mcpu=native -o CMakeFiles/alp_kernels.dir/vendor/alp/src/fastlanes_generated_unffor.cpp.o -c <repo>/vendor/alp/src/fastlanes_generated_unffor.cpp",
+    "directory": "<repo>/build",
+    "file": "<repo>/vendor/alp/src/fastlanes_generated_unffor.cpp",
+    "output": "CMakeFiles/alp_kernels.dir/vendor/alp/src/fastlanes_generated_unffor.cpp.o"
+  },
+  {
+    "command": "/usr/bin/clang++  -I<repo>/vendor/alp/include -O3 -DNDEBUG -std=c++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.4.sdk -fno-fast-math -ffp-contract=off -mcpu=native -o CMakeFiles/alp_kernels.dir/vendor/alp/src/fastlanes_ffor.cpp.o -c <repo>/vendor/alp/src/fastlanes_ffor.cpp",
+    "directory": "<repo>/build",
+    "file": "<repo>/vendor/alp/src/fastlanes_ffor.cpp",
+    "output": "CMakeFiles/alp_kernels.dir/vendor/alp/src/fastlanes_ffor.cpp.o"
+  },
+  {
+    "command": "/usr/bin/clang++  -I<repo>/vendor/alp/include -O3 -DNDEBUG -std=c++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.4.sdk -fno-fast-math -ffp-contract=off -mcpu=native -o CMakeFiles/alp_kernels.dir/vendor/alp/src/fastlanes_unffor.cpp.o -c <repo>/vendor/alp/src/fastlanes_unffor.cpp",
+    "directory": "<repo>/build",
+    "file": "<repo>/vendor/alp/src/fastlanes_unffor.cpp",
+    "output": "CMakeFiles/alp_kernels.dir/vendor/alp/src/fastlanes_unffor.cpp.o"
+  },
+  {
+    "command": "/usr/bin/clang++  -I<repo>/src -I<repo>/vendor/alp/include -O3 -DNDEBUG -std=c++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.4.sdk -fno-fast-math -ffp-contract=off -mcpu=native -o CMakeFiles/decode_paths.dir/src/decode_paths.cpp.o -c <repo>/src/decode_paths.cpp",
+    "directory": "<repo>/build",
+    "file": "<repo>/src/decode_paths.cpp",
+    "output": "CMakeFiles/decode_paths.dir/src/decode_paths.cpp.o"
+  },
+  {
+    "command": "/usr/bin/clang++  -I<repo>/src -I<repo>/vendor/alp/include -O3 -DNDEBUG -std=c++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.4.sdk -fno-fast-math -ffp-contract=off -mcpu=native -Wall -Wextra -Wpedantic -o CMakeFiles/alp_fusion_bench.dir/src/benchmark.cpp.o -c <repo>/src/benchmark.cpp",
+    "directory": "<repo>/build",
+    "file": "<repo>/src/benchmark.cpp",
+    "output": "CMakeFiles/alp_fusion_bench.dir/src/benchmark.cpp.o"
+  }
+]

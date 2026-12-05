@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "run_ids": [
+    "1",
+    "2",
+    "3"
+  ],
+  "run_count": 3,
+  "measurement_count": 2226,
+  "pair_count": 1113,
+  "bit_width_count": 53,
+  "values_per_vector": 1024,
+  "trials_per_width_by_run": {
+    "1": 7,
+    "2": 7,
+    "3": 7
+  },
+  "overall_median_paired_speedup": 1.1054336329946375,
+  "widths_fused_faster": 53,
+  "widths_fused_slower": 0,
+  "widths_equal": 0,
+  "exception_count_min": 0,
+  "exception_count_max": 0,
+  "speedup_definition": "paired non_fused ns/value divided by fused ns/value; greater than 1 favors fused",
+  "overall_definition": "median across the 53 per-width median paired speedups",
+  "aggregation": "pool (run_id, trial) pairs within each width; each pair has equal weight",
+  "spread_definition": "25th and 75th percentiles by linear interpolation; observed spread, not confidence intervals",
+  "throughput_units": "values/second in summary.csv; values/nanosecond in throughput plots",
+  "timing_units": "nanoseconds; CPU cycles are not measured or inferred",
+  "source_csv": "raw.csv",
+  "source_csv_sha256": "a8ee96759d8d424c946edf1253ce7c0a1a8710306015707b86201245c2f52c30"
+}
